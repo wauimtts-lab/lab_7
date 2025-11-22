@@ -56,6 +56,6 @@ def int_to_roman(num):
     return result
 
 
-# Ввод числа от пользователя
 number = int(input("Введите число: "))
 print("Римская запись:", int_to_roman(number))
+
